@@ -27,10 +27,7 @@ if (numero3 !== 5) {
 const numero4 = 10;
 if (numero4 % 5 === 0) {
   console.log("divisibile per 5");
-} else {
-  console.log("non divisibile per 5");
 }
-
 /* ESERCIZIO 4
   Scrivi un algoritmo per verificare che, dati due numeri interi, il valore di uno di essi sia 8 oppure se la loro addizione/sottrazione sia uguale a 8.
 */
@@ -39,7 +36,7 @@ if (numero4 % 5 === 0) {
 const numero5 = 4;
 const numero6 = 4;
 if (numero6 === 8) {
-  console.log("verifico se uguale a 8 --");
+  console.log("verifico");
 } else {
   console.log("verifico che l'addizione è 8 --", numero6 + numero5);
 }
@@ -95,17 +92,15 @@ if (numero11 % 2 === 0) {
   console.log("numero dispari");
 }
 
-/* ESERCIZIO 10
-  Modifica la logica del seguente algoritmo in modo che mostri in console il messaggio corretto in ogni circostanza.
-  let val = 7
-  if (val < 10) {
-      console.log("Meno di 10");
-    } else if (val < 5) {
-      console.log("Meno di 5");
-    } else {
-      console.log("Uguale a 10 o maggiore");
-    }
-*/
+//  ESERCIZIO 10 Modifica la logica del seguente algoritmo in modo che mostri in console il messaggio corretto in ogni circostanza.
+let val = 7;
+if (val < 10) {
+  console.log("Meno di 10");
+} else if (val < 5) {
+  console.log("Meno di 5");
+} else {
+  console.log("Uguale a 10 o maggiore");
+}
 
 /* SCRIVI QUI LA TUA RISPOSTA */
 
@@ -140,9 +135,11 @@ console.log(me.skills);
 */
 
 /* SCRIVI QUI LA TUA RISPOSTA */
-
+const arr = [];
+arr.push(1, 2, 3, 4, 5, 6, 7, 8, 9, 10);
 /* ESERCIZIO 15
   Scrivi del codice per sostituire l'ultimo elemento dell'array, ovvero il valore 10, con il valore 100.
 */
 
 /* SCRIVI QUI LA TUA RISPOSTA */
+arr[9] = 100;
