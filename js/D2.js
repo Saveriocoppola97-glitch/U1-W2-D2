@@ -143,3 +143,7 @@ arr.push(1, 2, 3, 4, 5, 6, 7, 8, 9, 10);
 
 /* SCRIVI QUI LA TUA RISPOSTA */
 arr[9] = 100;
+
+const name10 = "Johnn";
+const name11 = "johnn";
+console.log("rendiamoli uguali", name11 === name10.toLowerCase());
